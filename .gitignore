@@ -1,0 +1,26 @@
+# Raw engagement artifacts — never commit these
+*.pfx
+*.ccache
+*.kirbi
+*.ntds
+*.dit
+*.secrets
+*.sam
+*.zip
+*.bloodhound
+*_bloodhound.json
+*.cache
+
+# Loot / evidence directories
+loot/
+evidence/
+collection/
+raw/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
